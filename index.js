@@ -29,7 +29,7 @@ function getRandomAlphabet() {
 function getRandomSymbol() {
     let result = []
     for (let i=0; i<3; i++){
-        let randomSymbols = Math.floor(Math.random() * numbers.length)
+        let randomSymbols = Math.floor(Math.random() * symbols.length)
         result.push(symbols[randomSymbols])
     }
     return result
