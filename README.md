@@ -41,10 +41,3 @@ Then open `index.html` in your browser.
 2. The two passwords are shown in the boxes below the button.
 3. Clicking a box copies its password and briefly shows **Copied!**.
 4. The toggle in the top-right corner switches between dark and light mode.
-
-## Ideas for the future
-
-- Password length slider
-- Options to include or exclude symbols and numbers
-- Password strength meter
-- Remember the chosen theme with `localStorage`
